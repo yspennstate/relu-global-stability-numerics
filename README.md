@@ -1,5 +1,7 @@
 # Global Stability of Deep Gaussian ReLU Networks
 
+Zenodo: [doi:10.5281/zenodo.23329743](https://doi.org/10.5281/zenodo.23329743) (all versions).
+
 LaTeX manuscript, numerical generators and fixed-seed outputs. The publication-review revision
 of 5 September 2026 separates strict activation regions from ordinary cells with zero
 preactivations. See REVISION_NOTES.md for changes and verification scope.
