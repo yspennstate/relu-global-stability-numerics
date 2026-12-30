@@ -1,5 +1,7 @@
 # Global Stability of Deep Gaussian ReLU Networks
 
+Zenodo: [10.13140/rg.2.2.15909.26086](https://doi.org/10.13140/rg.2.2.15909.26086)
+
 Paper: [relu_global_stability.pdf](paper/relu_global_stability.pdf)
 
 Zenodo: [doi:10.5281/zenodo.23329743](https://doi.org/10.5281/zenodo.23329743) (all versions).
