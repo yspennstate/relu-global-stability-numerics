@@ -1,5 +1,7 @@
 # Global Stability of Deep Gaussian ReLU Networks
 
+Paper: [relu_global_stability.pdf](paper/relu_global_stability.pdf)
+
 Zenodo: [doi:10.5281/zenodo.23329743](https://doi.org/10.5281/zenodo.23329743) (all versions).
 
 LaTeX manuscript, numerical generators and fixed-seed outputs. The publication-review revision
